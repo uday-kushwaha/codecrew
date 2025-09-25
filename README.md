@@ -1,70 +1,121 @@
-# Getting Started with Create React App
+# ALMA Flutter App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A Flutter clone of the Alumni Linking and Management Application (ALMA) website.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- **Role-based Authentication**: Login system with different user roles (Student, Alumni, Admin)
+- **Dashboard Navigation**: Sidebar navigation with tabs for different sections
+- **Alumni Directory**: Search and browse alumni members
+- **Job Board**: View and apply for job opportunities
+- **Messages**: Chat system for connecting with other users
+- **News Feed**: Stay updated with latest news and announcements
+- **Profile Management**: Manage personal profile information
 
-### `npm start`
+## Design Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **Purple Gradient Theme**: Matching the original website's color scheme (#2D1B69)
+- **Modern UI**: Glass-morphism effects and smooth animations
+- **Responsive Design**: Optimized for different screen sizes
+- **Material Design**: Following Flutter's Material Design principles
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Getting Started
 
-### `npm test`
+### Prerequisites
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Flutter SDK (3.0.0 or higher)
+- Dart SDK (2.19.0 or higher)
 
-### `npm run build`
+### Installation
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+1. Clone this repository:
+```bash
+git clone <repository-url>
+cd alma_flutter_app
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+2. Install dependencies:
+```bash
+flutter pub get
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+3. Run the app:
+```bash
+flutter run
+```
 
-### `npm run eject`
+### Building for Production
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+To build an APK for Android:
+```bash
+flutter build apk
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+To build for iOS:
+```bash
+flutter build ios
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Project Structure
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```
+lib/
+├── main.dart                    # App entry point
+├── providers/
+│   └── user_provider.dart       # User state management
+├── screens/
+│   ├── login_screen.dart        # Login screen
+│   └── dashboard_screen.dart    # Main dashboard
+├── screens/sections/
+│   ├── alumni_directory_screen.dart
+│   ├── jobs_screen.dart
+│   ├── chat_screen.dart
+│   ├── news_screen.dart
+│   └── profile_screen.dart
+└── widgets/
+    ├── navbar.dart              # Top navigation bar
+    └── sidebar.dart             # Side navigation menu
+```
 
-## Learn More
+## Color Palette
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- **Primary**: #2D1B69 (Deep purple)
+- **Secondary**: #6B5B95 (Light purple)
+- **Background**: #F8F9FE (Light grayish blue)
+- **Text**: #2C2C54 (Dark gray)
+- **Card Background**: #FFFFFF (White)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Features Implemented
 
-### Code Splitting
+✅ Login screen with role-based authentication
+✅ Dashboard with sidebar navigation
+✅ Alumni directory with search functionality
+✅ Job board with job listings
+✅ Messages/chat interface
+✅ News feed with articles
+✅ Profile management screen
+✅ Responsive design
+✅ Smooth animations and transitions
+✅ Material Design components
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Future Enhancements
 
-### Analyzing the Bundle Size
+- Real-time messaging system
+- Push notifications
+- Advanced search filters
+- File upload functionality
+- Integration with backend API
+- Offline support
+- Dark mode toggle
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## Contributing
 
-### Making a Progressive Web App
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Test thoroughly
+5. Submit a pull request
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## License
 
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This project is licensed under the MIT License - see the LICENSE file for details.
