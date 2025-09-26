@@ -1,0 +1,29 @@
+name: alma_flutter_app
+description: Alumni Linking and Management Application - Flutter Clone
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.9.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  provider: ^6.0.5
+  shared_preferences: ^2.2.0
+  http: ^1.1.0
+  cached_network_image: ^3.2.3
+  flutter_staggered_animations: ^1.1.1
+  google_fonts: ^4.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
